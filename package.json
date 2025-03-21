@@ -1,0 +1,17 @@
+{
+  "name": "aiglasses",
+  "version": "1.0.0",
+  "main": "FoodApi.js",
+  "scripts": {
+    "start": "node FoodApi.js",
+    "dev": "node FoodApi.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
