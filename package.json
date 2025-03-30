@@ -9,9 +9,14 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "I will explain what is this project about and how to use it",
   "dependencies": {
+    "@huggingface/inference": "^3.6.2",
+    "body-parser": "^1.20.3",
     "cors": "^2.8.5",
-    "express": "^4.21.2"
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "lamejs": "^1.2.1",
+    "openai": "^4.89.0"
   }
 }

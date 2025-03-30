@@ -10,13 +10,20 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/quagga/0.12.1/quagga.min.js"></script>
     <script src="FoodApi.js"></script>
     <script src="BarcodeReader.js"></script>
+    
+    
 </head>
 <body>
+    
     <form id="food">
         <label for="barcode"> Barcode</label>
         <input type="number" id="barcode" name="barcode" value="0" >
         <button type="button" onclick="fetchAPI()">Find</button>
     </form>
+    
+    <button class="mic-toggle" id="mic"> Toggle mic</button>
+    <audio class="playback" controls></audio>
+    </main>
 
     <div id="container"></div>
     
@@ -24,6 +31,13 @@
         <h2>Live Webcam Feed</h2>
         <video id="webcam" width="640" height="480" autoplay></video>
     </div>
+
+    <button id="start">Start Recording</button>
+  <button id="stop" disabled>Stop Recording</button>
+  <audio id="audio" controls></audio>
+  <a id="downloadLink" style="display:none;">Download MP3</a>
+  <script src="recorder.js"></script>
+  <script src="libmp3lame.js"></script>
 
     <script>
 
@@ -48,6 +62,7 @@
         window.onload = startWebcam;
         
     </script>
+    <script src="main.js"></script>
     
 </body>
 </html>
